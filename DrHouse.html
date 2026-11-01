@@ -1,232 +1,1083 @@
-<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Inicio de sesión | CEMDOE</title>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CEMDOE | Home</title>
+
+    <meta name="description"
+          content="Centro Médico para la Diabetes, Obesidad y Especialidades. Atención médica integral y especializada.">
+
+
+    <!-- ARCHIVO CSS -->
+
+    <link rel="stylesheet" href="Primera_pagina.css">
+
+
+    <!-- ICONOS DE FONT AWESOME DESDE INTERNET -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- FUENTE GOOGLE FONTS -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Dancing+Script:wght@500&display=swap"
+        rel="stylesheet">
+
 </head>
+
 
 <body>
 
-    <!-- ==================================================
-         CONTENEDOR PRINCIPAL DEL LOGIN
-    =================================================== -->
+
+    <!-- ===================================== -->
+    <!-- ENCABEZADO -->
+    <!-- ===================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+
+            <!-- LOGO CEMDOE -->
+
+            <div class="logo">
+
+                <a href="index.html">
+
+                    <span class="logo-icono">
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </span>
+
+                    <span class="logo-texto">
+
+                        CEMDOE
+
+                    </span>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- MENÚ DE NAVEGACIÓN -->
+
+            <div class="menu">
+
+                <ul>
+
+                    <li>
+
+                        <a href="index.html" class="activo">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="agenda.html">
+
+                            Agenda de citas
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="especialistas.html">
+
+                            Perfil del especialista
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- PERFIL DEL USUARIO -->
+
+            <div class="perfil-usuario">
+
+                <a href="perfil.html">
+
+                    <i class="fa-solid fa-circle-user fa-2x"></i>
+
+                </a>
+
+                <i class="fa-solid fa-chevron-down"></i>
+
+            </div>
+
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ===================================== -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ===================================== -->
 
     <main>
 
-        <!-- ==================================================
-             SECCIÓN IZQUIERDA
-             Presentación de CEMDOE
-        =================================================== -->
 
-        <section>
 
-            <!-- Logo y nombre de CEMDOE -->
+        <!-- ================================= -->
+        <!-- SECCIÓN 1: HOME -->
+        <!-- ================================= -->
 
-            <header>
+        <section class="home" id="inicio">
+
+
+            <!-- TEXTO PRINCIPAL -->
+
+            <div class="home-contenido">
+
+
+                <p class="subtitulo">
+
+                    Centro Médico para la Diabetes,
+
+                    <br>
+
+                    Obesidad y Especialidades
+
+                </p>
+
+
+
+                <h1>
+
+                    Tu salud,
+
+                    <br>
+
+                    <strong>
+
+                        nuestra prioridad
+
+                    </strong>
+
+                </h1>
+
+
+
+                <p class="descripcion">
+
+                    En CEMDOE ofrecemos atención médica
+                    especializada con un enfoque integral,
+                    humano y de calidad.
+
+                </p>
+
+
+
+                <a href="#nosotros" class="boton">
+
+                    Conoce más sobre nosotros
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+            </div>
+
+
+
+            <!-- IMAGEN PRINCIPAL DESDE INTERNET -->
+
+            <div class="home-imagen">
 
                 <img
-                    src="img/logo-cemdoe.png"
-                    alt="Logo de CEMDOE"
-                >
 
-                <div>
+                    src="https://revistacontactord.com/wp-content/uploads/2022/04/Cemdoe-1193.jpg"
 
-                    <h1>CEMDOE</h1>
+                    alt="Centro médico moderno"
 
-                    <p>
-                        Centro Médico para la Diabetes,
-                        Obesidad y Especialidades
-                    </p>
+                    width="700">
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- ================================= -->
+        <!-- SECCIÓN 2: MISIÓN, VISIÓN Y VALORES -->
+        <!-- ================================= -->
+
+        <section class="informacion-institucional"
+                 id="informacion">
+
+
+
+            <!-- MISIÓN -->
+
+            <article class="mision">
+
+
+                <div class="icono">
+
+                    <i class="fa-solid fa-bullseye"></i>
 
                 </div>
 
-            </header>
 
-
-            <!-- Mensaje principal -->
-
-            <div>
 
                 <h2>
-                    Tu salud,
-                    <span>nuestra prioridad</span>
+
+                    Misión
+
                 </h2>
 
-                <p>
-                    Accede a tus citas, resultados y servicios
-                    médicos de forma rápida y segura.
-                </p>
 
-            </div>
-
-
-            <!-- Información inferior -->
-
-            <footer>
 
                 <p>
-                    PREVENCIÓN · TRATAMIENTO · BIENESTAR
+
+                    Brindar atención médica integral
+                    y de calidad, enfocada en la prevención,
+                    el diagnóstico y tratamiento de la
+                    diabetes, la obesidad y otras
+                    especialidades, mejorando la calidad
+                    de vida de nuestros pacientes.
+
                 </p>
 
-            </footer>
 
-        </section>
-
-
-        <!-- ==================================================
-             SECCIÓN DERECHA
-             Formulario de inicio de sesión
-        =================================================== -->
-
-        <section>
-
-            <!-- Contenedor del formulario -->
-
-            <div>
-
-                <!-- Título -->
-
-                <header>
-
-                    <p>
-                        Bienvenido a
-                    </p>
-
-                    <h2>
-                        CEMDOE
-                    </h2>
-
-                    <p>
-                        Inicia sesión para acceder a tu cuenta
-                        y continuar con tus servicios.
-                    </p>
-
-                </header>
+            </article>
 
 
-                <!-- ==================================================
-                     FORMULARIO
-                =================================================== -->
-
-                <form action="#" method="post">
 
 
-                    <!-- ==================================================
-                         CAMPO DE CORREO
-                    =================================================== -->
+            <!-- VISIÓN -->
 
-                    <div>
-
-                        <label for="email">
-                            Correo electrónico o usuario
-                        </label>
-
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="ejemplo@correo.com"
-                            autocomplete="email"
-                            required
-                        >
-
-                    </div>
+            <article class="vision">
 
 
-                    <!-- ==================================================
-                         CAMPO DE CONTRASEÑA
-                    =================================================== -->
+                <div class="icono">
 
-                    <div>
-
-                        <label for="password">
-                            Contraseña
-                        </label>
-
-                        <input
-                            type="password"
-                            id="password"
-                            name="password"
-                            placeholder="Ingresa tu contraseña"
-                            autocomplete="current-password"
-                            required
-                        >
-
-                    </div>
-
-
-                    <!-- ==================================================
-                         OPCIONES DEL USUARIO
-                    =================================================== -->
-
-                    <div>
-
-                        <!-- Mantener sesión -->
-
-                        <label for="remember">
-
-                            <input
-                                type="checkbox"
-                                id="remember"
-                                name="remember"
-                            >
-
-                            Mantener sesión iniciada
-
-                        </label>
-
-
-                        <!-- Recuperación de contraseña -->
-
-                        <a href="recuperar-contrasena.html">
-                            ¿Olvidaste tu contraseña?
-                        </a>
-
-                    </div>
-
-
-                    <!-- ==================================================
-                         BOTÓN DE INICIAR SESIÓN
-                    =================================================== -->
-
-                    <button type="submit">
-                        Iniciar sesión
-                    </button>
-
-
-                </form>
-
-
-                <!-- ==================================================
-                     REGISTRO DE NUEVO PACIENTE
-                =================================================== -->
-
-                <div>
-
-                    <p>
-                        ¿No tienes una cuenta?
-                    </p>
-
-                    <a href="registro.html">
-                        Regístrate aquí
-                    </a>
+                    <i class="fa-solid fa-eye"></i>
 
                 </div>
 
 
-            </div>
+
+                <h2>
+
+                    Visión
+
+                </h2>
+
+
+
+                <p>
+
+                    Ser el centro médico líder en la región
+                    en el manejo de la diabetes, la obesidad
+                    y especialidades, reconocido por su
+                    excelencia, innovación y compromiso
+                    con la salud.
+
+                </p>
+
+
+            </article>
+
+
+
+
+            <!-- VALORES -->
+
+            <article class="valores">
+
+
+                <div class="icono">
+
+                    <i class="fa-regular fa-gem"></i>
+
+                </div>
+
+
+
+                <h2>
+
+                    Valores
+
+                </h2>
+
+
+
+                <ul>
+
+                    <li>Compromiso</li>
+
+                    <li>Respeto</li>
+
+                    <li>Responsabilidad</li>
+
+                    <li>Ética</li>
+
+                    <li>Calidad</li>
+
+                </ul>
+
+
+            </article>
+
 
         </section>
 
+
+
+
+        <!-- ================================= -->
+        <!-- SECCIÓN 3: ¿QUIÉNES SOMOS? -->
+        <!-- ================================= -->
+
+        <section class="sobre-nosotros"
+                 id="nosotros">
+
+
+
+            <!-- IMAGEN DE PERSONAL MÉDICO -->
+
+            <div class="nosotros-imagen">
+
+
+                <img
+
+                    src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=85"
+
+                    alt="Doctora profesional de la salud"
+
+                    width="450"
+
+                    loading="lazy">
+
+
+            
+                <span class="cuadro cuadro--verde" aria-hidden="true"></span>
+                <span class="cuadro cuadro--oscuro" aria-hidden="true"></span>
+                <span class="cuadro cuadro--azul" aria-hidden="true"></span>
+            </div>
+
+
+
+
+            <!-- INFORMACIÓN -->
+
+            <div class="nosotros-contenido">
+
+
+                <p class="subtitulo">
+
+                    SOBRE CEMDOE
+
+                </p>
+
+
+
+                <h2>
+
+                    ¿Quiénes somos?
+
+                </h2>
+
+
+
+                <p>
+
+                    Somos un centro médico especializado
+                    en el manejo de la diabetes, la obesidad
+                    y otras áreas de la salud, con un equipo
+                    de profesionales altamente capacitados
+                    y tecnología de vanguardia.
+
+                </p>
+
+
+
+                <p>
+
+                    Nuestro compromiso es acompañarte
+                    en cada etapa de tu tratamiento,
+                    brindando una atención personalizada,
+                    cercana y enfocada en tu bienestar.
+
+                </p>
+
+
+
+                <a href="nosotros.html"
+                   class="boton-secundario">
+
+                    Conoce más
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- ================================= -->
+        <!-- SECCIÓN 4: ESPECIALIDADES -->
+        <!-- ================================= -->
+
+        <section class="especialidades"
+                 id="especialidades">
+
+
+
+            <!-- ENCABEZADO -->
+
+            <div class="especialidades-encabezado">
+
+
+                <p class="subtitulo">
+
+                    NUESTRAS
+
+                </p>
+
+
+
+                <h2>
+
+                    Áreas de especialidad disponibles
+
+                </h2>
+
+
+
+                <a href="especialidades.html">
+
+                    Ver todas las especialidades
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+            </div>
+
+
+
+
+            <!-- CONTENEDOR DE ESPECIALIDADES -->
+
+            <div class="especialidades-contenedor">
+
+
+
+
+                <!-- DIABETOLOGÍA -->
+
+                <article class="especialidad">
+
+
+                    <div class="especialidad-icono">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Diabetología
+
+                    </h3>
+
+
+                </article>
+
+
+
+
+                <!-- ENDOCRINOLOGÍA -->
+
+                <article class="especialidad">
+
+
+                    <div class="especialidad-icono">
+
+                        <i class="fa-solid fa-dna"></i>
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Endocrinología
+
+                    </h3>
+
+
+                </article>
+
+
+
+
+                <!-- NUTRICIÓN -->
+
+                <article class="especialidad">
+
+
+                    <div class="especialidad-icono">
+
+                        <i class="fa-solid fa-apple-whole"></i>
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Nutrición
+
+                    </h3>
+
+
+                </article>
+
+
+
+
+                <!-- OBESIDAD -->
+
+                <article class="especialidad">
+
+
+                    <div class="especialidad-icono">
+
+                        <i class="fa-solid fa-weight-scale"></i>
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Obesidad
+
+                    </h3>
+
+
+                </article>
+
+
+
+
+                <!-- MEDICINA INTERNA -->
+
+                <article class="especialidad">
+
+
+                    <div class="especialidad-icono">
+
+                        <i class="fa-solid fa-stethoscope"></i>
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Medicina Interna
+
+                    </h3>
+
+
+                </article>
+
+
+
+
+                <!-- OTRAS ESPECIALIDADES -->
+
+                <article class="especialidad">
+
+
+                    <div class="especialidad-icono">
+
+                        <i class="fa-solid fa-heart-pulse"></i>
+
+                    </div>
+
+
+
+                    <h3>
+
+                        Otras especialidades
+
+                    </h3>
+
+
+                </article>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- ================================= -->
+        <!-- SECCIÓN 5: UBICACIÓN -->
+        <!-- ================================= -->
+
+        <section class="ubicacion"
+                 id="ubicacion">
+
+
+
+            <!-- INFORMACIÓN -->
+
+            <div class="ubicacion-contenido">
+
+
+                <p class="subtitulo">
+
+                    UBICACIÓN
+
+                </p>
+
+
+
+                <h2>
+
+                    Estamos aquí para ti
+
+                </h2>
+
+
+
+                <p>
+
+                    Visítanos en nuestras instalaciones
+                    y recibe la atención que mereces
+                    en un ambiente seguro, moderno
+                    y cómodo.
+
+                </p>
+
+
+
+
+                <!-- DIRECCIÓN -->
+
+                <div class="direccion">
+
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+
+
+                    <address>
+
+                        Av. Luperón esq. Clara María Pardo,
+
+                        <br>
+
+                        San Gerónimo, Santo Domingo,
+
+                        <br>
+
+                        República Dominicana.
+
+                    </address>
+
+
+                </div>
+
+
+
+
+                <!-- BOTÓN DE GOOGLE MAPS -->
+
+                <a
+
+                    href="https://www.google.com/maps/search/?api=1&query=CEMDOE+Santo+Domingo"
+
+                    target="_blank"
+
+                    rel="noopener noreferrer"
+
+                    class="boton-secundario">
+
+
+                    Cómo llegar
+
+                    <i class="fa-solid fa-map"></i>
+
+
+                </a>
+
+
+            </div>
+
+
+
+
+            <!-- MAPA DE GOOGLE -->
+
+            <div class="ubicacion-mapa">
+
+
+                <iframe
+
+                    src="https://www.google.com/maps?q=CEMDOE%20Santo%20Domingo&output=embed"
+
+                    width="450"
+
+                    height="300"
+
+                    style="border:0;"
+
+                    loading="lazy"
+
+                    referrerpolicy="no-referrer-when-downgrade"
+
+                    title="Ubicación de CEMDOE en Google Maps">
+
+                </iframe>
+
+
+            </div>
+
+
+        </section>
+
+
     </main>
+
+
+
+
+    <!-- ===================================== -->
+    <!-- SECCIÓN 6: CONTACTO -->
+    <!-- ===================================== -->
+
+    <footer id="contacto">
+
+
+
+        <div class="footer-contenido">
+
+
+
+
+            <!-- INFORMACIÓN GENERAL -->
+
+            <div class="footer-informacion">
+
+
+                <h2>
+
+                    Contáctanos
+
+                </h2>
+
+
+
+                <p>
+
+                    Estamos disponibles para resolver
+                    tus dudas y brindarte la mejor
+                    atención.
+
+                </p>
+
+
+            </div>
+
+
+
+
+            <!-- SERVICIO AL CLIENTE -->
+
+            <div class="footer-servicio">
+
+
+                <h3>
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    Servicio al cliente
+
+                </h3>
+
+
+
+                <p>
+
+                    <a href="tel:+18097410000">
+
+                        (809) 741-0000
+
+                    </a>
+
+                </p>
+
+
+
+                <p>
+
+                    Lunes a viernes:
+
+                    <br>
+
+                    7:00 a.m. - 7:00 p.m.
+
+                </p>
+
+
+
+                <p>
+
+                    Sábados:
+
+                    <br>
+
+                    7:00 a.m. - 1:00 p.m.
+
+                </p>
+
+
+
+
+                <!-- CORREO -->
+
+                <p>
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="mailto:info@cemdoe.com">
+
+                        info@cemdoe.com
+
+                    </a>
+
+                </p>
+
+
+            </div>
+
+
+
+
+            <!-- REDES SOCIALES -->
+
+            <div class="footer-redes">
+
+
+                <h3>
+
+                    Síguenos en nuestras redes
+
+                </h3>
+
+
+
+
+                <div class="redes-iconos">
+
+
+
+
+                    <!-- INSTAGRAM -->
+
+                    <a
+                        href="https://www.instagram.com/cemdoe/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+
+
+
+                    <!-- FACEBOOK -->
+
+                    <a
+                        href="https://www.facebook.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Facebook">
+
+                        <i class="fa-brands fa-facebook"></i>
+
+                    </a>
+
+
+
+
+                    <!-- X -->
+
+                    <a
+                        href="https://x.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="X">
+
+                        <i class="fa-brands fa-x-twitter"></i>
+
+                    </a>
+
+
+
+
+                    <!-- YOUTUBE -->
+
+                    <a
+                        href="https://www.youtube.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="YouTube">
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+
+
+
+                    <!-- LINKEDIN -->
+
+                    <a
+                        href="https://www.linkedin.com/company/cemdoe/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="LinkedIn">
+
+                        <i class="fa-brands fa-linkedin"></i>
+
+                    </a>
+
+
+                </div>
+
+
+
+
+                <p class="frase-footer">
+
+                    Tu salud,
+
+                    <br>
+
+                    nuestra prioridad
+
+                    <i class="fa-solid fa-heart"></i>
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+        <!-- ================================= -->
+        <!-- PIE DE PÁGINA INFERIOR -->
+        <!-- ================================= -->
+
+        <div class="footer-inferior">
+
+
+
+
+            <!-- LOGO -->
+
+            <div class="footer-logo">
+
+
+                <a href="index.html">
+
+
+                    <i class="fa-solid fa-plus"></i>
+
+
+                    <strong>
+
+                        CEMDOE
+
+                    </strong>
+
+
+                </a>
+
+
+            </div>
+
+
+
+
+            <!-- DERECHOS RESERVADOS -->
+
+            <div class="copyright">
+
+
+                <p>
+
+                    &copy; 2026 CEMDOE.
+
+                    Todos los derechos reservados.
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </footer>
+
 
 </body>
 
 </html>
-=======
-hola :)
->>>>>>> c295db50b18e3873d421ba1ddccb095e2994478b

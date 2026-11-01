@@ -1,0 +1,454 @@
+/* ==========================================================
+   CEMDOE · Inicio de sesión
+   Diseño de referencia: 1536 × 1024 px
+   ========================================================== */
+
+/* ---------- 1. VARIABLES ---------- */
+:root {
+    --teal-900: #0f5558;
+    --teal-700: #186d70;
+    --teal-600: #1a7a7f;
+    --green:    #5fb791;
+    --text-muted: #5f7c82;
+    --placeholder: #8fa3a8;
+    --border: #dbe3e6;
+    --panel-bg: #f8f9fb;
+    --font: 'Outfit', 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* ---------- 2. RESET Y BASE ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+    margin: 0;
+    font-family: var(--font);
+    color: var(--teal-900);
+    background: var(--panel-bg);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, p { margin: 0; }
+
+a { color: inherit; }
+
+svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+.visually-hidden {
+    position: absolute;
+    width: 1px; height: 1px;
+    margin: -1px; padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ---------- 3. ESTRUCTURA (60 % / 40 %) ---------- */
+.login {
+    display: grid;
+    grid-template-columns: 59.6fr 40.4fr;
+    min-height: 100vh;
+}
+
+/* ==========================================================
+   4. SECCIÓN IZQUIERDA · MARCA
+   ========================================================== */
+.login__brand {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    padding: clamp(40px, 6.2vh, 64px) clamp(32px, 5.9vw, 90px) 0;
+    color: #fff;
+    overflow: hidden;
+    /* Cielo que continúa por encima de la fotografía */
+    background: linear-gradient(180deg, #2b6590 0%, #2f78a8 30%, #4c8dba 60%);
+}
+
+/* Fotografía del edificio */
+.login__brand::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    left: -6.4%;
+    top: 5.5%;
+    width: 154%;
+    aspect-ratio: 1500 / 1126;
+    background: url("img/edificio-cemdoe.jpg") center / 100% 100% no-repeat;
+    /* Difumina el borde superior de la foto con el cielo de fondo */
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 16%);
+            mask-image: linear-gradient(180deg, transparent 0, #000 16%);
+}
+
+/* Capa de oscurecimiento sutil (arriba para el texto, abajo para el pie) */
+.login__brand::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background:
+        linear-gradient(180deg, rgba(38, 88, 125, .55) 0%, rgba(38, 88, 125, .30) 38%, rgba(38, 88, 125, 0) 60%),
+        linear-gradient(0deg, rgba(20, 45, 55, .75) 0%, rgba(20, 45, 55, 0) 18%);
+}
+
+/* Logo + nombre */
+.brand-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-header__logo {
+    width: 82px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.brand-header h1 {
+    font-size: 44px;
+    font-weight: 600;
+    letter-spacing: .02em;
+    line-height: 1;
+}
+
+.brand-header__text p {
+    margin-top: 6px;
+    max-width: 240px;
+    font-size: 12.5px;
+    line-height: 1.2;
+    color: #d6eaf5;
+}
+
+/* Mensaje principal */
+.brand-hero {
+    margin-top: clamp(48px, 7.4vh, 78px);
+}
+
+.brand-hero h2 {
+    font-size: clamp(36px, 3vw, 46px);
+    font-weight: 300;
+    line-height: 1.02;
+    letter-spacing: -.005em;
+}
+
+.brand-hero h2 span {
+    display: block;
+    font-weight: 600;
+}
+
+.brand-hero p {
+    max-width: 440px;
+    margin-top: 22px;
+    font-size: 16px;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, .92);
+}
+
+/* Pie: PREVENCIÓN · TRATAMIENTO · BIENESTAR */
+.brand-footer {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+    margin: auto 0 0 -18px;
+    padding-bottom: clamp(28px, 4.3vh, 48px);
+}
+
+.brand-footer::before {
+    content: "";
+    width: 36px;
+    height: 2px;
+    background: var(--green);
+}
+
+.brand-footer p {
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: .24em;
+    color: rgba(255, 255, 255, .78);
+}
+
+/* ==========================================================
+   5. SECCIÓN DERECHA · FORMULARIO
+   ========================================================== */
+.login__panel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px clamp(24px, 5.6vw, 87px) 72px;
+    background: var(--panel-bg);
+    overflow: hidden;
+}
+
+.login-card {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 448px;
+}
+
+/* Encabezado */
+.login-card__header > p:first-child {
+    font-size: 20px;
+    color: var(--teal-700);
+    line-height: 1.2;
+}
+
+.login-card__header h2 {
+    margin-top: 4px;
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: .01em;
+    line-height: 1.1;
+    color: var(--teal-900);
+}
+
+.login-card__header > p:last-child {
+    max-width: 300px;
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+/* ---------- Formulario ---------- */
+.login-form { margin-top: 46px; }
+
+.field + .field { margin-top: 29px; }
+
+.field__control { position: relative; }
+
+.field__control input {
+    width: 100%;
+    height: 58px;
+    padding: 0 56px 0 58px;
+    font: 400 15px var(--font);
+    color: var(--teal-900);
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: 0 2px 6px rgba(15, 85, 88, .04);
+    transition: border-color .2s, box-shadow .2s;
+}
+
+.field__control input::placeholder { color: var(--placeholder); }
+
+.field__control input:focus {
+    outline: none;
+    border-color: var(--teal-700);
+    box-shadow: 0 0 0 3px rgba(24, 109, 112, .15);
+}
+
+/* Iconos decorativos: no interfieren con la escritura */
+.field__icon {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    width: 22px;
+    height: 22px;
+    transform: translateY(-50%);
+    color: var(--teal-900);
+    pointer-events: none;
+}
+
+/* Botón ojo */
+.field__toggle {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    transform: translateY(-50%);
+    color: var(--teal-600);
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.field__toggle:focus-visible { outline: 2px solid var(--teal-700); }
+
+.field__toggle svg { width: 20px; height: 20px; }
+
+.icon-eye-off { display: none; }
+.field__toggle.is-visible .icon-eye     { display: none; }
+.field__toggle.is-visible .icon-eye-off { display: block; }
+
+/* Opciones */
+.login-form__options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 29px;
+    font-size: 13.5px;
+}
+
+.login-form__options a {
+    color: var(--teal-600);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.login-form__options a:hover { text-decoration: underline; }
+
+.checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: #4d666c;
+    cursor: pointer;
+}
+
+.checkbox input {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    flex-shrink: 0;
+    background: #fff center / 14px no-repeat;
+    border: 1.5px solid var(--teal-700);
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.checkbox input:checked {
+    background-color: var(--teal-700);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+}
+
+.checkbox input:focus-visible { outline: 2px solid var(--teal-700); outline-offset: 2px; }
+
+/* Botón principal */
+.btn-login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    height: 52px;
+    margin-top: 38px;
+    font: 400 16px var(--font);
+    color: #fff;
+    background: var(--teal-700);
+    border: 0;
+    border-radius: 11px;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+.btn-login:hover { background: #135a5d; }
+.btn-login:focus-visible { outline: 3px solid rgba(24, 109, 112, .35); outline-offset: 2px; }
+.btn-login svg { width: 18px; height: 18px; stroke-width: 1.8; }
+
+/* Registro */
+.register {
+    margin-top: 58px;
+    text-align: center;
+    font-size: 13.5px;
+}
+
+.register p {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: #6d8388;
+}
+
+.register p::before,
+.register p::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #e1e8ea;
+}
+
+.register a {
+    display: inline-block;
+    margin-top: 14px;
+    color: var(--teal-600);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+/* ---------- Elementos decorativos ---------- */
+.deco { position: absolute; pointer-events: none; }
+
+.deco--pale-a { top: -10px; right: 54px;  width: 58px; height: 82px; background: #ebf4f1; border-radius: 0 0 14px 14px; }
+.deco--teal   { top: -10px; right: -12px; width: 66px; height: 84px; background: #93c3c5; border-radius: 0 0 14px 14px; }
+.deco--mint   { top: 76px;  right: 62px;  width: 49px; height: 50px; background: #cee7d2; border-radius: 14px; }
+.deco--pale-b { top: 76px;  right: -12px; width: 66px; height: 72px; background: #e9f4f0; border-radius: 14px; }
+
+.deco--circle {
+    right: -140px;
+    bottom: -230px;
+    width: 400px;
+    height: 400px;
+    background: #ecf3f2;
+    border-radius: 50%;
+}
+
+.deco--circle::before {
+    content: "";
+    position: absolute;
+    inset: 22px;
+    border: 1.5px solid #3f9a94;
+    border-radius: 50%;
+    clip-path: inset(0 0 55% 0);
+    opacity: .85;
+}
+
+/* ==========================================================
+   6. RESPONSIVE
+   ========================================================== */
+
+/* Tabletas */
+@media (max-width: 1024px) {
+    .login { grid-template-columns: 1fr 1fr; }
+    .login__brand { padding-inline: 32px; }
+    .brand-header__logo { width: 64px; }
+    .brand-header h1 { font-size: 34px; }
+    .brand-header__text p { font-size: 11px; }
+    .brand-hero h2 { font-size: 34px; }
+    .brand-hero p { font-size: 15px; }
+    .brand-footer { margin-left: 0; gap: 20px; }
+    .brand-footer p { letter-spacing: .14em; font-size: 11px; }
+}
+
+/* Móviles y tabletas pequeñas: una sola columna */
+@media (max-width: 768px) {
+    .login { grid-template-columns: 1fr; }
+
+    .login__brand {
+        min-height: 420px;
+        padding: 32px 24px 0;
+    }
+
+    .login__brand::before {
+        left: -10%; top: auto; bottom: 0;
+        width: 130%;
+    }
+
+    .brand-hero { margin-top: 36px; }
+    .brand-hero h2 { font-size: 34px; }
+    .brand-footer { padding-bottom: 20px; }
+
+    .login__panel { padding: 48px 24px 64px; }
+    .login-card__header h2 { font-size: 36px; }
+}
+
+@media (max-width: 420px) {
+    .login-form__options { flex-direction: column; align-items: flex-start; gap: 14px; }
+    .brand-footer p { letter-spacing: .08em; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+}

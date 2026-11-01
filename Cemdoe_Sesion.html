@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio de sesión | CEMDOE</title>
+
+    <!-- Tipografía Outfit (Google Fonts). Si no hay conexión, se usa la fuente de respaldo definida en style.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="Syle.css">
+</head>
+
+<body>
+
+    <!-- ==================================================
+         CONTENEDOR PRINCIPAL DEL LOGIN
+    =================================================== -->
+
+    <main class="login">
+
+        <!-- ==================================================
+             SECCIÓN IZQUIERDA
+             Presentación de CEMDOE
+        =================================================== -->
+
+        <section class="login__brand">
+
+            <!-- Logo y nombre de CEMDOE -->
+
+            <header class="brand-header">
+
+                <img
+                    class="brand-header__logo"
+                    src="img/logo-cemdoe.png"
+                    alt="Logo de CEMDOE"
+                >
+
+                <div class="brand-header__text">
+
+                    <h1>CEMDOE</h1>
+
+                    <p>
+                        Centro Médico para la Diabetes,
+                        Obesidad y Especialidades
+                    </p>
+
+                </div>
+
+            </header>
+
+
+            <!-- Mensaje principal -->
+
+            <div class="brand-hero">
+
+                <h2>
+                    Tu salud,
+                    <span>nuestra prioridad</span>
+                </h2>
+
+                <p>
+                    Accede a tus citas, resultados y servicios
+                    médicos de forma rápida y segura.
+                </p>
+
+            </div>
+
+
+            <!-- Información inferior -->
+
+            <footer class="brand-footer">
+
+                <p>
+                    PREVENCIÓN · TRATAMIENTO · BIENESTAR
+                </p>
+
+            </footer>
+
+        </section>
+
+
+        <!-- ==================================================
+             SECCIÓN DERECHA
+             Formulario de inicio de sesión
+        =================================================== -->
+
+        <section class="login__panel">
+
+            <!-- Elementos decorativos (no tienen contenido) -->
+            <span class="deco deco--pale-a" aria-hidden="true"></span>
+            <span class="deco deco--teal" aria-hidden="true"></span>
+            <span class="deco deco--mint" aria-hidden="true"></span>
+            <span class="deco deco--pale-b" aria-hidden="true"></span>
+            <span class="deco deco--circle" aria-hidden="true"></span>
+
+            <!-- Contenedor del formulario -->
+
+            <div class="login-card">
+
+                <!-- Título -->
+
+                <header class="login-card__header">
+
+                    <p>
+                        Bienvenido a
+                    </p>
+
+                    <h2>
+                        CEMDOE
+                    </h2>
+
+                    <p>
+                        Inicia sesión para acceder a tu cuenta
+                        y continuar con tus servicios.
+                    </p>
+
+                </header>
+
+
+                <!-- ==================================================
+                     FORMULARIO
+                =================================================== -->
+
+                <form class="login-form" action="#" method="post">
+
+
+                    <!-- ==================================================
+                         CAMPO DE CORREO
+                    =================================================== -->
+
+                    <div class="field">
+
+                        <label class="visually-hidden" for="email">
+                            Correo electrónico o usuario
+                        </label>
+
+                        <div class="field__control">
+
+                            <svg class="field__icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="8" r="4"/>
+                                <path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/>
+                            </svg>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Correo electrónico o usuario"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         CAMPO DE CONTRASEÑA
+                    =================================================== -->
+
+                    <div class="field">
+
+                        <label class="visually-hidden" for="password">
+                            Contraseña
+                        </label>
+
+                        <div class="field__control">
+
+                            <svg class="field__icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="4" y="11" width="16" height="10" rx="2"/>
+                                <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+                            </svg>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Contraseña"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <!-- Botón mostrar / ocultar contraseña (ver script.js) -->
+                            <button
+                                type="button"
+                                class="field__toggle"
+                                id="toggle-password"
+                                aria-label="Mostrar contraseña"
+                                aria-controls="password"
+                            >
+                                <svg class="icon-eye" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/>
+                                    <circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                <svg class="icon-eye-off" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M10.7 5.1A10.4 10.4 0 0 1 12 5c6.5 0 10 7 10 7a17 17 0 0 1-2.6 3.6M6.6 6.6A17 17 0 0 0 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/>
+                                    <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/>
+                                    <path d="M2 2l20 20"/>
+                                </svg>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         OPCIONES DEL USUARIO
+                    =================================================== -->
+
+                    <div class="login-form__options">
+
+                        <!-- Mantener sesión -->
+
+                        <label class="checkbox" for="remember">
+
+                            <input
+                                type="checkbox"
+                                id="remember"
+                                name="remember"
+                                checked
+                            >
+
+                            Mantener sesión iniciada
+
+                        </label>
+
+
+                        <!-- Recuperación de contraseña -->
+
+                        <a href="recuperar-contrasena.html">
+                            ¿Olvidaste tu contraseña?
+                        </a>
+
+                    </div>
+
+
+                    <!-- ==================================================
+                         BOTÓN DE INICIAR SESIÓN
+                    =================================================== -->
+
+                    <button class="btn-login" type="submit">
+                        Iniciar sesión
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 12h14M13 6l6 6-6 6"/>
+                        </svg>
+                    </button>
+
+
+                </form>
+
+
+                <!-- ==================================================
+                     REGISTRO DE NUEVO PACIENTE
+                =================================================== -->
+
+                <div class="register">
+
+                    <p>
+                        ¿No tienes una cuenta?
+                    </p>
+
+                    <a href="registro.html">
+                        Regístrate aquí
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
