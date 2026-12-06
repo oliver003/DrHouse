@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi perfil | CEMDOE</title>
+<link rel="stylesheet" href="Primera_pagina.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="paginas.css">
+<script>if (!(localStorage.getItem("cemdoe_session") || sessionStorage.getItem("cemdoe_session"))) location.href = "Cemdoe_Sesion.html";</script>
+</head>
+<body>
+<main class="pg">
+  <section class="pg-banner">
+    <h1>Mi perfil</h1>
+    <p>Consulta tus datos y tus próximas citas.</p>
+  </section>
+
+  <div class="pg-perfil" style="margin-top:32px">
+    <section class="pg-box">
+      <div class="pg-avatar" id="p-avatar">?</div>
+      <h3 id="p-nombre">Cargando…</h3>
+      <dl class="pg-datos">
+        <div><dt>Correo</dt><dd id="p-correo">—</dd></div>
+        <div><dt>Usuario</dt><dd id="p-usuario">—</dd></div>
+        <div><dt>Tipo de cuenta</dt><dd id="p-rol">—</dd></div>
+        <div><dt>Miembro desde</dt><dd id="p-desde">—</dd></div>
+      </dl>
+      <p class="pg-msg" id="msg" role="alert" hidden style="margin-top:16px"></p>
+      <div class="pg-acciones">
+        <button type="button" id="btn-clave">Cambiar contraseña por correo</button>
+        <button type="button" id="btn-salir" class="main">Cerrar sesión</button>
+      </div>
+    </section>
+
+    <section>
+      <h2 style="margin-top:0">Próximas citas</h2>
+      <ul class="pg-lista" id="p-citas"></ul>
+      <div class="pg-cta" style="margin-top:20px"><a href="agenda.html" class="boton">Agendar una cita <i class="fa-solid fa-arrow-right"></i></a></div>
+    </section>
+  </div>
+</main>
+<script type="module" src="js/layout.js"></script>
+<script type="module" src="js/home.js"></script>
+<script type="module" src="js/perfil.js"></script>
+</body>
+</html>

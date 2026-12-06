@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conoce CEMDOE | CEMDOE</title>
+<link rel="stylesheet" href="Primera_pagina.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="paginas.css">
+<script>if (!(localStorage.getItem("cemdoe_session") || sessionStorage.getItem("cemdoe_session"))) location.href = "Cemdoe_Sesion.html";</script>
+</head>
+<body>
+<main class="pg">
+  <section class="pg-banner">
+    <h1>Conoce CEMDOE</h1>
+    <p>Todo lo que necesitas saber para recibir atención en el Centro Médico para la Diabetes, Obesidad y Especialidades.</p>
+  </section>
+
+  <h2>Qué atendemos</h2>
+  <div class="pg-grid">
+    <article class="pg-box"><i class="fa-solid fa-droplet"></i><h3>Diabetología</h3><p>Control y educación para vivir bien con diabetes.</p></article>
+    <article class="pg-box"><i class="fa-solid fa-dna"></i><h3>Endocrinología</h3><p>Tiroides, metabolismo y desequilibrios hormonales.</p></article>
+    <article class="pg-box"><i class="fa-solid fa-apple-whole"></i><h3>Nutrición</h3><p>Planes de alimentación adaptados a tu condición.</p></article>
+    <article class="pg-box"><i class="fa-solid fa-weight-scale"></i><h3>Obesidad</h3><p>Manejo integral del peso con metas realistas.</p></article>
+    <article class="pg-box"><i class="fa-solid fa-stethoscope"></i><h3>Medicina Interna</h3><p>Evaluación general y seguimiento de enfermedades crónicas.</p></article>
+  </div>
+
+  <h2>Cómo recibir atención</h2>
+  <ol class="pg-steps">
+    <li><strong>Crea tu cuenta</strong>Regístrate con tu correo y accede a tu perfil de paciente.</li>
+    <li><strong>Agenda tu cita</strong>Elige especialidad, médico, fecha y hora desde la web.</li>
+    <li><strong>Visítanos</strong>Preséntate el día de tu cita y recibe atención personalizada.</li>
+  </ol>
+
+  <h2>Horarios y ubicación</h2>
+  <div class="pg-two">
+    <div class="pg-box"><i class="fa-solid fa-clock"></i><h3>Horario de atención</h3><p>Lunes a viernes: 7:00 a.m. - 7:00 p.m.<br>Sábados: 7:00 a.m. - 1:00 p.m.</p></div>
+    <div class="pg-box"><i class="fa-solid fa-location-dot"></i><h3>Dónde estamos</h3><p>Av. Luperón esq. Clara María Pardo, San Gerónimo, Santo Domingo, República Dominicana.</p></div>
+  </div>
+
+  <div class="pg-cta">
+    <a href="agenda.html" class="boton">Agendar una cita <i class="fa-solid fa-arrow-right"></i></a>
+    <a href="https://www.google.com/maps/search/?api=1&query=CEMDOE+Santo+Domingo" target="_blank" rel="noopener noreferrer" class="boton-secundario">Cómo llegar <i class="fa-solid fa-map"></i></a>
+  </div>
+</main>
+<script type="module" src="js/layout.js"></script>
+<script type="module" src="js/home.js"></script>
+</body>
+</html>

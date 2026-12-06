@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agenda de citas | CEMDOE</title>
+<link rel="stylesheet" href="Primera_pagina.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="paginas.css">
+<script>if (!(localStorage.getItem("cemdoe_session") || sessionStorage.getItem("cemdoe_session"))) location.href = "Cemdoe_Sesion.html";</script>
+</head>
+<body>
+<main class="pg">
+  <section class="pg-banner">
+    <h1>Agenda de citas</h1>
+    <p>Elige tu especialidad, el médico y el horario que mejor te convenga. Atendemos de lunes a sábado.</p>
+  </section>
+
+  <div class="pg-agenda" style="margin-top:32px">
+    <form class="pg-form" id="form-cita">
+      <h2 style="margin:0">Nueva cita</h2>
+      <p class="pg-msg" id="msg" role="alert" hidden></p>
+      <label>Especialidad
+        <select id="esp" required><option value="">Selecciona una especialidad</option></select>
+      </label>
+      <label>Médico
+        <select id="medico" required><option value="">Selecciona un médico</option></select>
+      </label>
+      <label>Fecha
+        <input type="date" id="fecha" required>
+      </label>
+      <label>Hora
+        <select id="hora" required><option value="">Selecciona una hora</option></select>
+      </label>
+      <label>Motivo de la consulta (opcional)
+        <textarea id="motivo" rows="3" maxlength="300" placeholder="Cuéntanos brevemente el motivo"></textarea>
+      </label>
+      <button type="submit" id="reservar">Agendar cita</button>
+    </form>
+
+    <section>
+      <h2 style="margin-top:0">Mis citas</h2>
+      <ul class="pg-lista" id="lista"></ul>
+    </section>
+  </div>
+</main>
+<script type="module" src="layout.js"></script>
+<script type="module" src="home.js"></script>
+<script type="module" src="Agenda.js"></script>
+</body>
+</html>
